@@ -19,6 +19,7 @@ android {
 
   defaultConfig {
     applicationId = BuildConfig.packageName
+    applicationIdSuffix = ".matt" // <-- Add this exact line here!
     vectorDrawables.useSupportLibrary = true
   }
 
